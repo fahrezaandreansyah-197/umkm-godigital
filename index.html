@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UMKM GoDigital: website untuk usaha kecil, tampil online terima beres</title>
-<meta name="description" content="Jasa pembuatan website profil usaha dan katalog produk untuk UMKM. Kamu siapkan materinya, tim kami yang mengurus desain, pembuatan, sampai serah terima.">
-<meta property="og:title" content="UMKM GoDigital: tampil online, terima beres">
-<meta property="og:description" content="Website profil usaha dan katalog produk untuk UMKM, mulai Rp899.000.">
+<meta name="description" content="Jasa pembuatan website profil usaha dan katalog produk untuk UMKM, mulai Rp899.000.">
+<meta property="og:title" content="UMKM GoDigital: website untuk usaha kecil, tampil online terima beres">
+<meta property="og:description" content="Jasa pembuatan website profil usaha dan katalog produk untuk UMKM, mulai Rp899.000.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,16 +18,14 @@
 
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#" aria-label="UMKM GoDigital, ke atas">
+    <a class="brand" href="index.html" aria-label="UMKM GoDigital, ke beranda">
       <img src="assets/logo.svg" alt="" width="40" height="40">
       <span class="brand-name">UMKM <b>Go</b><i>Digital</i></span>
     </a>
-    <nav class="nav" aria-label="Menu utama">
-      <a href="#cara-kerja">Cara kerja</a>
-      <a href="#paket">Paket</a>
-      <a href="#contoh">Contoh</a>
-      <a href="#faq">Tanya jawab</a>
-      <a class="btn btn-sm" href="#kontak">Konsultasi</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="index.html" aria-current="page">Beranda</a><a href="paket.html">Layanan dan paket</a><a href="portofolio.html">Portofolio</a><a href="tentang.html">Tentang</a><a href="kontak.html">Kontak</a>
+      <a class="btn btn-sm" href="kontak.html">Konsultasi</a>
     </nav>
   </div>
   <div class="awning" aria-hidden="true"></div>
@@ -40,8 +38,8 @@
       <h1>Tampil online,<br>terima beres.</h1>
       <p class="lead">Kamu punya usaha dan produknya. Kami buatkan website yang rapi dan mudah dibuka dari HP: profil usaha, katalog, lokasi, dan tombol pesan lewat WhatsApp.</p>
       <div class="cta-row">
-        <a class="btn" href="#kontak">Konsultasi gratis</a>
-        <a class="btn btn-ghost" href="#paket">Lihat paket dan harga</a>
+        <a class="btn" href="kontak.html">Konsultasi gratis</a>
+        <a class="btn btn-ghost" href="paket.html">Lihat paket dan harga</a>
       </div>
       <p class="small">Mulai Rp899.000. Harga akhir kami sampaikan setelah konsultasi.</p>
     </div>
@@ -50,29 +48,26 @@
         <div class="bar"><span></span><span></span><span></span><em>warung-ayem.vercel.app</em></div>
         <img src="assets/warung-ayem.jpg" alt="Tampilan website Warung Ayem buatan UMKM GoDigital" width="1280" height="700">
       </div>
-      <figcaption>Contoh hasil: website Warung Ayem, Wonogiri. <a href="https://warung-ayem.vercel.app/" target="_blank" rel="noopener">Buka websitenya</a></figcaption>
+      <figcaption>Contoh hasil: website Warung Ayem, Wonogiri. <a href="portofolio.html">Lihat contohnya</a></figcaption>
     </figure>
   </div>
 </section>
 
-<section class="sec" id="cara-kerja">
+<section class="sec">
   <div class="wrap">
-    <h2>Kamu siapkan materi, kami urus sisanya</h2>
-    <p class="sec-lead">Tidak perlu paham pemrograman. Setiap proyek punya penanggung jawab yang memastikan kebutuhan, jadwal, dan hasilnya sesuai kesepakatan.</p>
-    <ol class="steps">
-      <li><h3>Konsultasi</h3><p>Ceritakan usaha, tujuan website, dan siapa yang ingin kamu jangkau. Kami rekomendasikan paket yang pas.</p></li>
-      <li><h3>Penawaran</h3><p>Ruang lingkup, estimasi waktu, dan biaya kami tulis jelas. Kamu setuju dulu sebelum pengerjaan.</p></li>
-      <li><h3>Kirim materi</h3><p>Logo, foto, deskripsi, harga, dan kontak usaha. Belum lengkap? Kami bantu susun.</p></li>
-      <li><h3>Desain dan pembuatan</h3><p>Kamu melihat rancangan halaman lebih dulu, lalu kami bangun dan uji di HP maupun komputer.</p></li>
-      <li><h3>Revisi dan serah terima</h3><p>Revisi sesuai batas yang disepakati. Setelah lunas, website tayang dan kamu menerima panduan memperbarui isinya.</p></li>
-    </ol>
+    <h2>Website yang melengkapi media sosialmu</h2>
+    <div class="trio">
+      <div><h3>Kamu tidak perlu paham pemrograman</h3><p>Kami menerjemahkan kebutuhan usahamu menjadi website. Kamu cukup menyiapkan logo, foto, deskripsi, harga, dan kontak.</p></div>
+      <div><h3>Enak dibuka dari HP</h3><p>Tampilan menyesuaikan layar HP maupun komputer, dan tautannya mudah dibagikan lewat WhatsApp, Instagram, atau QR Code.</p></div>
+      <div><h3>Pelanggan langsung bisa memesan</h3><p>Tombol WhatsApp di katalog mengarahkan calon pembeli ke nomor usahamu, lengkap dengan pesan yang sudah tersusun.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="sec sec-tint" id="paket">
+<section class="sec sec-tint">
   <div class="wrap">
-    <h2>Pilih paket sesuai kebutuhan usahamu</h2>
-    <p class="sec-lead">Harga di bawah adalah harga awal. Fitur tambahan dan biaya pihak ketiga kami jelaskan sebelum kamu setuju.</p>
+    <h2>Tiga paket, harga awal yang jelas</h2>
+    <p class="sec-lead">Pilih sesuai jumlah halaman dan fitur yang kamu butuhkan.</p>
     <div class="plans">
       <article class="plan">
         <h3>Starter</h3>
@@ -83,7 +78,7 @@
           <li>Informasi usaha dan kontak</li>
           <li>Tampil rapi di HP dan komputer</li>
         </ul>
-        <a class="btn btn-ghost" href="#kontak" data-paket="Starter">Pilih Starter</a>
+        <a class="btn btn-ghost" href="kontak.html?paket=Starter">Pilih Starter</a>
       </article>
       <article class="plan plan-main">
         <p class="badge">Paling banyak cocok untuk UMKM</p>
@@ -95,7 +90,7 @@
           <li>Tombol pesan ke WhatsApp</li>
           <li>Peta lokasi Google Maps</li>
         </ul>
-        <a class="btn" href="#kontak" data-paket="Growth">Pilih Growth</a>
+        <a class="btn" href="kontak.html?paket=Growth">Pilih Growth</a>
       </article>
       <article class="plan">
         <h3>Professional</h3>
@@ -106,24 +101,14 @@
           <li>Fitur tambahan sesuai kesepakatan</li>
           <li>Semua isi paket Growth</li>
         </ul>
-        <a class="btn btn-ghost" href="#kontak" data-paket="Professional">Pilih Professional</a>
+        <a class="btn btn-ghost" href="kontak.html?paket=Professional">Pilih Professional</a>
       </article>
     </div>
-
-    <div class="extras">
-      <div>
-        <h3>Pemeliharaan Rp100.000 per bulan</h3>
-        <p>Pemeriksaan teknis dan pembaruan ringan sesuai ruang lingkup yang disepakati. Bersifat pilihan.</p>
-      </div>
-      <div>
-        <h3>Fitur tambahan</h3>
-        <p>QR Code menuju website, formulir kontak, dan pembaruan konten. Jika butuh layanan berlangganan pihak ketiga, biayanya kami sampaikan terbuka.</p>
-      </div>
-    </div>
+    <p class="more"><a class="textlink" href="paket.html">Lihat detail paket dan cara kerja</a></p>
   </div>
 </section>
 
-<section class="sec" id="contoh">
+<section class="sec">
   <div class="wrap case">
     <div class="case-text">
       <h2>Contoh: Warung Makan &amp; Lesehan Ayem</h2>
@@ -141,46 +126,10 @@
   </div>
 </section>
 
-<section class="sec sec-tint" id="faq">
-  <div class="wrap faq">
-    <h2>Pertanyaan yang sering muncul</h2>
-    <details><summary>Saya sudah punya Instagram dan WhatsApp. Masih perlu website?</summary><p>Media sosial bagus untuk promosi. Website jadi pusat informasi yang tertata: profil, katalog, lokasi, dan kontak dalam satu tautan yang bisa kamu bagikan di mana saja. Website melengkapi, bukan menggantikan.</p></details>
-    <details><summary>Apakah harga sudah termasuk domain dan hosting?</summary><p>Itu kami jelaskan sebelum kamu setuju. Biaya domain dan hosting bisa masuk paket atau dibayar terpisah, tergantung kebutuhan, dan kami tuliskan di penawaran beserta biaya perpanjangannya.</p></details>
-    <details><summary>Berapa lama pengerjaannya?</summary><p>Tergantung paket dan seberapa cepat materi lengkap. Estimasi waktu kami tulis di penawaran, dan kami kabari kalau ada perubahan jadwal.</p></details>
-    <details><summary>Bagaimana kalau saya mau mengubah isi website nanti?</summary><p>Kamu menerima panduan dasar untuk memperbarui informasi. Kalau tidak mau repot, paket pemeliharaan bulanan bisa dipilih.</p></details>
-    <details><summary>Saya tidak punya foto produk yang bagus. Bisa tetap jalan?</summary><p>Bisa. Kamu boleh mulai dengan foto yang ada. Kami bantu menatanya, dan fotonya bisa diganti kapan saja.</p></details>
-    <details><summary>Usaha saya di luar Jawa Tengah. Apakah bisa dilayani?</summary><p>Bisa. Konsultasi, pengiriman materi, dan serah terima dilakukan online, jadi lokasi tidak membatasi.</p></details>
-  </div>
-</section>
-
-<section class="sec" id="kontak">
-  <div class="wrap contact">
-    <div class="contact-text">
-      <h2>Ceritakan usahamu</h2>
-      <p>Isi formulir singkat ini. Tombol kirim membuka WhatsApp dengan pesan yang sudah tersusun, jadi kamu tinggal menekan kirim.</p>
-      <p class="small">Konsultasi awal tidak dipungut biaya dan tidak mengikat.</p>
-    </div>
-    <form class="form" id="form-wa" novalidate>
-      <label>Nama kamu
-        <input name="nama" autocomplete="name" required>
-      </label>
-      <label>Nama dan jenis usaha
-        <input name="usaha" placeholder="Contoh: Toko batik, Solo" required>
-      </label>
-      <label>Paket yang diminati
-        <select name="paket">
-          <option>Belum tahu, mau konsultasi dulu</option>
-          <option>Starter</option>
-          <option>Growth</option>
-          <option>Professional</option>
-        </select>
-      </label>
-      <label>Catatan (boleh dikosongkan)
-        <textarea name="catatan" rows="3"></textarea>
-      </label>
-      <p class="err" id="err" role="alert" hidden>Isi nama kamu dan nama usahamu dulu.</p>
-      <button class="btn" type="submit">Kirim lewat WhatsApp</button>
-    </form>
+<section class="band">
+  <div class="wrap band-in">
+    <h2>Siap punya website untuk usahamu?</h2>
+    <a class="btn" href="kontak.html">Konsultasi gratis</a>
   </div>
 </section>
 </main>
@@ -196,16 +145,17 @@
       <p>Melayani UMKM di seluruh Indonesia lewat konsultasi online.</p>
     </div>
     <div class="foot-links">
-      <a href="#paket">Paket</a>
-      <a href="#contoh">Contoh</a>
-      <a href="#faq">Tanya jawab</a>
-      <a href="#kontak">Konsultasi</a>
+      <a href="index.html">Beranda</a>
+      <a href="paket.html">Layanan dan paket</a>
+      <a href="portofolio.html">Portofolio</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
     </div>
   </div>
   <p class="wrap copy">Bersama UMKM, kita tumbuh lebih digital. © 2026 UMKM GoDigital</p>
 </footer>
 
-<a class="wa-float" id="wa-float" href="#kontak" aria-label="Konsultasi lewat WhatsApp">Chat WhatsApp</a>
+<a class="wa-float" id="wa-float" href="kontak.html" aria-label="Konsultasi lewat WhatsApp">Chat WhatsApp</a>
 <script src="script.js"></script>
 </body>
 </html>

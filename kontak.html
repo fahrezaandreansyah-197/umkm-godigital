@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak dan konsultasi | UMKM GoDigital</title>
+<meta name="description" content="Konsultasi pembuatan website untuk usahamu lewat WhatsApp.">
+<meta property="og:title" content="Kontak dan konsultasi | UMKM GoDigital">
+<meta property="og:description" content="Konsultasi pembuatan website untuk usahamu lewat WhatsApp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#isi">Lewati ke isi halaman</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html" aria-label="UMKM GoDigital, ke beranda">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span class="brand-name">UMKM <b>Go</b><i>Digital</i></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="index.html">Beranda</a><a href="paket.html">Layanan dan paket</a><a href="portofolio.html">Portofolio</a><a href="tentang.html">Tentang</a><a href="kontak.html" aria-current="page">Kontak</a>
+      <a class="btn btn-sm" href="kontak.html">Konsultasi</a>
+    </nav>
+  </div>
+  <div class="awning" aria-hidden="true"></div>
+</header>
+
+<main id="isi">
+<section class="page-hero"><div class="wrap"><h1>Kontak dan konsultasi</h1><p class="lead">Ceritakan usahamu. Konsultasi awal tidak dipungut biaya dan tidak mengikat.</p></div></section>
+<section class="sec">
+  <div class="wrap contact">
+    <div class="contact-text">
+      <h2>Ceritakan usahamu</h2>
+      <p>Isi formulir singkat ini. Tombol kirim membuka WhatsApp dengan pesan yang sudah tersusun, jadi kamu tinggal menekan kirim.</p>
+    </div>
+    <form class="form" id="form-wa" novalidate>
+      <label>Nama kamu
+        <input name="nama" autocomplete="name" required>
+      </label>
+      <label>Nama dan jenis usaha
+        <input name="usaha" placeholder="Contoh: Toko batik, Solo" required>
+      </label>
+      <label>Paket yang diminati
+        <select name="paket">
+          <option>Belum tahu, mau konsultasi dulu</option>
+          <option>Starter</option>
+          <option>Growth</option>
+          <option>Professional</option>
+        </select>
+      </label>
+      <label>Catatan (boleh dikosongkan)
+        <textarea name="catatan" rows="3"></textarea>
+      </label>
+      <p class="err" id="err" role="alert" hidden>Isi nama kamu dan nama usahamu dulu.</p>
+      <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec sec-tint">
+  <div class="wrap faq">
+    <h2>Pertanyaan yang sering muncul</h2>
+    <details><summary>Saya sudah punya Instagram dan WhatsApp. Masih perlu website?</summary><p>Media sosial bagus untuk promosi. Website jadi pusat informasi yang tertata: profil, katalog, lokasi, dan kontak dalam satu tautan yang bisa kamu bagikan di mana saja. Website melengkapi, bukan menggantikan.</p></details><details><summary>Apakah harga sudah termasuk domain dan hosting?</summary><p>Itu kami jelaskan sebelum kamu setuju. Biaya domain dan hosting bisa masuk paket atau dibayar terpisah, tergantung kebutuhan, dan kami tuliskan di penawaran beserta biaya perpanjangannya.</p></details><details><summary>Berapa lama pengerjaannya?</summary><p>Tergantung paket dan seberapa cepat materi lengkap. Estimasi waktu kami tulis di penawaran, dan kami kabari kalau ada perubahan jadwal.</p></details><details><summary>Bagaimana kalau saya mau mengubah isi website nanti?</summary><p>Kamu menerima panduan dasar untuk memperbarui informasi. Kalau tidak mau repot, paket pemeliharaan bulanan bisa dipilih.</p></details><details><summary>Saya tidak punya foto produk yang bagus. Bisa tetap jalan?</summary><p>Bisa. Kamu boleh mulai dengan foto yang ada. Kami bantu menatanya, dan fotonya bisa diganti kapan saja.</p></details><details><summary>Usaha saya di luar Jawa Tengah. Apakah bisa dilayani?</summary><p>Bisa. Konsultasi, pengiriman materi, dan serah terima dilakukan online, jadi lokasi tidak membatasi.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">UMKM <b>Go</b><i>Digital</i></p>
+      <p>Tampil online, terima beres.</p>
+    </div>
+    <div>
+      <p>Gumpang Lor, Pabelan, Kecamatan Kartasura,<br>Kabupaten Sukoharjo, Jawa Tengah</p>
+      <p>Melayani UMKM di seluruh Indonesia lewat konsultasi online.</p>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">Beranda</a>
+      <a href="paket.html">Layanan dan paket</a>
+      <a href="portofolio.html">Portofolio</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+  </div>
+  <p class="wrap copy">Bersama UMKM, kita tumbuh lebih digital. © 2026 UMKM GoDigital</p>
+</footer>
+
+<a class="wa-float" id="wa-float" href="kontak.html" aria-label="Konsultasi lewat WhatsApp">Chat WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
